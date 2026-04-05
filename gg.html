@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Mehu ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to right, #2c3e50, #4ca1af);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #333;
+      overflow: hidden;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .image {
+      width: 280px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 550px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+    h1 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin: 15px 0;
+    }
+    h2 {
+      margin-top: 20px;
+      color: #4ca1af;
+    }
+    button {
+      margin: 15px;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      position: relative;
+    }
+    .yes {
+      background: #4ca1af;
+      color: white;
+    }
+    .no {
+      background: #ddd;
+      position: absolute;
+    }
+    .yes:hover {
+      background: #357f89;
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="your-photo.jpg" alt="Mehu" class="image">
+
+    <div class="card">
+      <h1>Mehu ❤️</h1>
+      <p>
+        Getting to know you has been one of the most genuine and meaningful experiences of my life.
+        There is a calmness and happiness I feel when I talk to you that I cannot easily explain.
+      </p>
+      <p>
+        Over time, I’ve realized that what I feel is not just admiration — it’s something deeper,
+        something I value and want to grow with sincerity.
+      </p>
+      <p>
+        I don’t want to rush anything, but I also don’t want to leave these feelings unspoken.
+      </p>
+
+      <h2>Will you be with me?</h2>
+
+      <button class="yes" onclick="yesClicked()">Yes</button>
+      <button class="no" onmouseover="moveButton(this)">No</button>
+    </div>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="display:flex;justify-content:center;align-items:center;height:100vh;font-family:Georgia,serif;flex-direction:column;background:#f0f4f8;text-align:center;">
+          <h1 style="color:#2c3e50;">Thank you ❤️</h1>
+          <p style="font-size:20px;max-width:500px;">
+            This truly means a lot to me. I promise to value and respect what we have,
+            and to build something meaningful together.
+          </p>
+        </div>
+      `;
+    }
+
+    function moveButton(btn) {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      btn.style.left = x + 'px';
+      btn.style.top = y + 'px';
+    }
+  </script>
+</body>
+</html>
